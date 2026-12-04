@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "payanim",
+  "version": "${version}",
+  "name": "PayAnim",
+  "description": "Animation bei erhaltenen Zahlungen. Made by Blox.",
+  "authors": ["Blox"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": { "client": ["blox.payanim.PayAnim"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": ">=1.21.11",
+    "fabric-api": "*"
+  }
+}
